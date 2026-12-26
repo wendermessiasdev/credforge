@@ -1,6 +1,6 @@
-# Gerador de Senhas
+# CredForge
 
-Aplicativo de portfólio em Python, Streamlit, HTML, CSS e JavaScript. A interface oferece geração de senhas aleatórias, frases-senha e PINs. Os valores secretos são gerados no navegador com a Web Crypto API e não são enviados ao Python, a uma API ou a um serviço de compartilhamento.
+Gerador de senhas, frases-senha e PINs. Aplicativo de portfólio em Python, Streamlit, HTML, CSS e JavaScript. A interface oferece geração de senhas aleatórias, frases-senha e PINs. Os valores secretos são gerados no navegador com a Web Crypto API e não são enviados ao Python, a uma API ou a um serviço de compartilhamento.
 
 ## Recursos
 

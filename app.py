@@ -3,7 +3,7 @@ from pathlib import Path
 
 import streamlit as st
 
-st.set_page_config(page_title="Gerador de Senhas", page_icon="🔐", layout="wide")
+st.set_page_config(page_title="CredForge", page_icon="🔐", layout="wide")
 
 PASTA_PROJETO = Path(__file__).resolve().parent
 PASTA_WEB = PASTA_PROJETO / "web"
