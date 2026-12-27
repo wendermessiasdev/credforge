@@ -3,10 +3,10 @@ from pathlib import Path
 
 import streamlit as st
 
-st.set_page_config(page_title="CredForge", page_icon="🔐", layout="wide")
-
 PASTA_PROJETO = Path(__file__).resolve().parent
 PASTA_WEB = PASTA_PROJETO / "web"
+
+st.set_page_config(page_title="CredForge", page_icon=PASTA_WEB / "favicon.svg", layout="wide")
 
 
 def carregar_interface():
